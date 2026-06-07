@@ -1,0 +1,17 @@
+{% extends 'base.html' %}
+
+{% block body %}
+
+<h1>BIENVENIDO {{ session['nombre'] }}</h1>
+
+<p>Fecha de registro:  {{ fecha_registro }}</p>
+<br>
+{% if inicio_sesion %}
+    <p>Ultimo login: {{ inicio_sesion }}</p>
+{% endif %}
+
+<a href="{{ url_for('cerrarsesion') }}">Cerrar sesion</a>
+
+<a href="{{ url_for('api') }}">Ir a la API</a>
+
+{% endblock %}

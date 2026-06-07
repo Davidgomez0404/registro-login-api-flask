@@ -1,0 +1,26 @@
+{% extends 'base.html' %}
+
+{% block body %}
+
+<a href="{{ url_for('cerrarsesion') }}">Cerrar sesion</a>
+
+<a href="{{ url_for('api') }}">Volver a API</a>
+
+<h1>Mis favoritos</h1>
+
+{% if not favoritos %}
+    <p>No tienes favoritos todavia</p>
+{% endif %}
+
+
+{% for f in favoritos %}
+<div>
+    <p>{{ f[0] }}</p>
+    <img src="{{ f[1] }}" alt="" width="150">
+
+</div>
+
+
+{% endfor %}
+
+{% endblock %}

@@ -1,0 +1,22 @@
+
+venv/
+.env/
+
+# Variables sensibles
+.env
+
+# Bases de datos
+*.db
+
+# Archivos de Python compilados
+__pycache__/
+*.pyc
+
+# Configuración del sistema
+.DS_Store
+
+# Archivos de entorno
+instance/
+
+# Logs
+*.log

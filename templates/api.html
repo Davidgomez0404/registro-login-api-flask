@@ -1,0 +1,26 @@
+{% extends 'base.html' %}
+
+{% block body %}
+
+<a href="{{ url_for('cerrarsesion') }}">Cerrar sesion</a>
+
+{% for p in personajes %}
+
+    <div>
+        <p>{{ p['name'] }}</p>
+        <img src="{{ p['image'] }}" alt="" width="150">
+        <form action="{{ url_for('favoritos') }}" method="post">
+            <input type="hidden" name="name" value="{{ p['name'] }}">
+            <input type="hidden" name="image" value="{{ p['image'] }}">
+
+            <button>Añadir a favoritos</button>
+
+        </form>
+
+    </div>
+
+
+{% endfor %}
+
+
+{% endblock %}
